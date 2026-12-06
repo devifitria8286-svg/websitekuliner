@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasty Good - Website Kuliner Nusantara</title>
+  <style>
+    /* CSS eksternal untuk Website Kuliner Tasty Good */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f1ea;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #4a5d4e;
+  color: #ffffff;
+  padding: 24px 32px 44px 32px;
+}
+
+.navbar {
+  max-width: 1000px;
+  margin: 0 auto 32px auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+nav a {
+  color: #f4f1ea;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd1a9;
+  text-decoration: underline;
+}
+
+.btn-nav {
+  background-color: #f27d24;
+  color: #ffffff;
+  padding: 9px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn-nav:hover {
+  background-color: #d96612;
+}
+
+.hero {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.hero-teks {
+  flex: 1 1 420px;
+}
+
+.hero-teks h1 {
+  color: #ffffff;
+  font-size: 36px;
+  line-height: 1.25;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.hero-gambar {
+  flex: 1 1 360px;
+  max-width: 440px;
+}
+
+.hero-gambar img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  display: block;
+}
+
+.btn-utama {
+  display: inline-block;
+  background-color: #f27d24;
+  color: #ffffff;
+  padding: 11px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-utama:hover {
+  background-color: #d96612;
+}
+
+main {
+  max-width: 1000px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+h2, h3 {
+  color: #2f3e33;
+  margin-top: 0;
+}
+
+.daftar-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.kartu-menu {
+  flex: 1 1 260px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px;
+  background-color: #faf9f6;
+}
+
+.kartu-menu img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.harga {
+  color: #d95d1a;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #4a5d4e;
+  color: #ffffff;
+}
+
+video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+input, textarea, select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+button {
+  margin-top: 16px;
+  background-color: #f27d24;
+  color: #ffffff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d96612;
+}
+
+footer {
+  background-color: #2f3e33;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #ffd1a9;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Bagian Header dan Navigasi -->
+  <header>
+    <div class="navbar">
+      <div class="brand">Tasty Good</div>
+      <nav>
+        <a href="#About Us">Tentang</a>
+        <a href="#Menu">Daftar Menu</a>
+        <a href="#Price">Tabel Harga</a>
+        <a href="#Media">Video &amp; Audio</a>
+      </nav>
+      <a href="#Order" class="btn-nav">Pesan Sekarang</a>
+    </div>
+
+    <div class="hero">
+      <div class="hero-teks">
+        <h1>Bringing the Taste of Indonesia to Your Table.</h1>
+        <p><strong>Tasty Good</strong> menyajikan hidangan khas Nusantara dengan <b>bumbu rempah pilihan</b>, dimasak segar setiap hari untuk pengalaman makan yang <i>hangat</i> dan <em>istimewa</em>.</p>
+        <p>Nikmati <mark>promo spesial akhir pekan</mark> serta <u>gratis antar</u> untuk area sekitar kota.</p>
+        <a href="#menu" class="btn-utama">Lihat Daftar Menu</a>
+      </div>
+
+      <div class="hero-gambar">
+        <img src="gambar/kuliner.jpeg" alt="Hidangan Spesial Tasty Good">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bagian Tentang & Keunggulan (List) -->
+    <section id="#About Us">
+      <h2>Tentang Tasty Good</h2>
+      <p>Kami menghadirkan cita rasa masakan rumahan dan kuliner tradisional Indonesia dengan penyajian modern yang rapi dan higienis.</p>
+
+      <h3>Keunggulan Kami</h3>
+      <ul>
+        <li>Menggunakan bahan baku segar dan rempah asli</li>
+        <li>Porsi pas dengan cita rasa autentik</li>
+        <li>Cocok untuk santap siang, keluarga, maupun acara khusus</li>
+      </ul>
+
+      <h3>Langkah Pemesanan</h3>
+      <ol>
+        <li>Pilih menu makanan favorit pada katalog atau tabel harga</li>
+        <li>Isi formulir pemesanan dengan lengkap</li>
+        <li>Konfirmasi pesanan dan tunggu makanan diantar</li>
+      </ol>
+    </section>
+
+    <!-- Bagian Daftar Makanan, Gambar, Harga & Deskripsi (5 Menu) -->
+    <section id="Menu">
+      <h2>Daftar Menu &amp; Deskripsi</h2>
+
+      <div class="daftar-menu">
+        <div class="kartu-menu">
+          <img src="gambar/rawon.jpeg" alt="Rawon Daging Sapi Tasty Good">
+          <h3>Rawon Daging Sapi</h3>
+          <p class="harga">Rp 27.000</p>
+          <p>Kuah kluwek hitam pekat dengan potongan daging sapi empuk, tauge pendek, dan sambal terasi.</p>
+        </div>
+
+        <div class="kartu-menu">
+          <img src="gambar/sate ayam.jpeg" alt="Sate Ayam Rempah Tasty Good">
+          <h3>Sate Ayam Rempah</h3>
+          <p class="harga">Rp 22.000</p>
+          <p>Tusukan daging ayam bakar berbumbu kacang gurih manis lengkap dengan lontong dan bawang goreng.</p>
+        </div>
+
+        <div class="kartu-menu">
+          <img src="gambar/ayam bakar.jpeg" alt="Ayam Bakar Madu Tasty Good">
+          <h3>Ayam Bakar Madu</h3>
+          <p class="harga">Rp 25.000</p>
+          <p>Ayam panggang berbalut kecap dan madu alami, disajikan bersama lalapan segar serta sambal terasi.</p>
+        </div>
+
+        <div class="kartu-menu">
+          <img src="gambar/nasi goreng.jpeg" alt="Nasi Goreng Spesial Tasty Good">
+          <h3>Nasi Goreng Spesial</h3>
+          <p class="harga">Rp 22.000</p>
+          <p>Nasi goreng bumbu rempah dengan toping taburan bawang goreng, telur mata sapi, acar segar, dan kerupuk udang.</p>
+        </div>
+
+        <div class="kartu-menu">
+          <img src="gambar/ikan bakar.jpeg" alt="Ikan Bakar Sambal Matah Tasty Good">
+          <h3>Ikan Bakar Sambal Matah</h3>
+          <p class="harga">Rp 32.000</p>
+          <p>Ikan gurame segar dibakar dengan olesan bumbu kuning gurih, disajikan bersama sambal matah dan lalapan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Tabel Daftar Menu & Harga -->
+    <section id="Price">
+      <h2>Tabel Daftar Menu dan Harga</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama Makanan</th>
+            <th>Kategori</th>
+            <th>Harga</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Rawon Daging Sapi</td>
+            <td>Makanan Utama</td>
+            <td>Rp 27.000</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Sate Ayam Rempah</td>
+            <td>Menu Bakar</td>
+            <td>Rp 22.000</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Ayam Bakar Madu</td>
+            <td>Menu Bakar</td>
+            <td>Rp 25.000</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Nasi Goreng Spesial</td>
+            <td>Makanan Utama</td>
+            <td>Rp 22.000</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Ikan Bakar Sambal Matah</td>
+            <td>Menu Bakar</td>
+            <td>Rp 32.000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Bagian Video dan Audio -->
+    <section id="Media">
+      <h2>Video &amp; Audio Kuliner</h2>
+
+      <h3>Video Suasana Dapur &amp; Penyajian</h3>
+      <p>Simak proses persiapan hidangan khas Tasty Good melalui video berikut:</p>
+      <video controls width="560">
+        <source src="video/profil kuliner.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutar video.
+      </video>
+
+      <h3>Audio Musik Latar Restoran</h3>
+      <p>Dengarkan musik latar santai saat menjelajahi menu kami:</p>
+      <audio controls>
+        <source src="audio/musik kuliner.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+    </section>
+
+    <!-- Bagian Formulir Pemesanan -->
+    <section id="pOrder">
+      <h2>Formulir Pemesanan</h2>
+      <p>Silakan lengkapi data di bawah ini untuk melakukan pemesanan makanan:</p>
+
+      <form action="#" method="post">
+        <label for="nama">Nama Pemesan</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+        <label for="telepon">Nomor HP / WhatsApp</label>
+        <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 081234567890" required>
+
+        <label for="pilihan-menu">Pilih Menu</label>
+        <select id="pilihan-menu" name="pilihan-menu">
+          <option value="rawon">Rawon Daging Sapi - Rp 28.000</option>
+          <option value="sate">Sate Ayam Rempah - Rp 24.000</option>
+          <option value="ayam-bakar">Ayam Bakar Madu - Rp 26.000</option>
+          <option value="nasi-goreng">Nasi Goreng Spesial - Rp 22.000</option>
+          <option value="ikan-bakar">Ikan Bakar Sambal Matah - Rp 32.000</option>
+        </select>
+
+        <label for="jumlah">Jumlah Porsi</label>
+        <input type="number" id="jumlah" name="jumlah" min="1" value="1" required>
+
+        <label for="catatan">Catatan Pesanan &amp; Alamat</label>
+        <textarea id="catatan" name="catatan" rows="4" placeholder="Tulis alamat pengiriman atau catatan pedas/tidak pedas..."></textarea>
+
+        <button type="submit">Kirim Pesanan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tasty Good Kuliner. Kunjungi juga <a href="#menu">Katalog Menu</a>.</p>
+  </footer>
+
+</body>
+</html>
